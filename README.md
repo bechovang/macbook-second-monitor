@@ -152,5 +152,17 @@ winget install --id LizardByte.Sunshine
 
 ---
 
+## ⚙️ Kinh nghiệm tinh chỉnh tối ưu (Pro Tips)
+
+### 1. Codec H.264 & Tối ưu nhiệt độ cho Mac đời cũ
+* Đối với MacBook Pro đời 2015 (Intel Iris 6100), nên chọn **Video Codec là H.264** trong cài đặt Moonlight (thay vì HEVC/H.265). Bộ giải mã phần cứng Intel của Mac 2015 xử lý H.264 cực kỳ mát mẻ, không bị nghẽn CPU hay rớt gói mạng.
+* Đặt đúng độ phân giải vật lý của máy 13-inch là **`2560 x 1600`** (tránh chọn `2880 x 1800` của bản 15-inch gây quá tải băng thông giải mã).
+
+### 2. Về tùy chọn YUV 4:4:4 (Chroma Subsampling)
+* Tùy chọn **YUV 4:4:4** yêu cầu bộ giải mã phần cứng đời mới (Apple Silicon M-series hoặc card rời thế hệ mới). Trên chip Intel 2015, Moonlight sẽ không hỗ trợ phần cứng tính năng này.
+* **Cách khắc phục để chữ nét căng:** Vì màn hình MacBook hiển thị ở độ phân giải Retina 2K (`2560x1600`, ~227 PPI), bạn chỉ cần kéo thanh **Bitrate** trong Moonlight lên **35 – 50 Mbps** và đặt **Scale** trên Windows là **150%**, toàn bộ văn bản và code sẽ sắc nét tuyệt đối mà không cần tới YUV 4:4:4.
+
+---
+
 ## 📄 License
 Tài liệu và cấu hình được đóng gói dưới giấy phép [MIT License](LICENSE).
