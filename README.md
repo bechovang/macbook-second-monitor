@@ -55,6 +55,16 @@ Mặc định driver VDD chỉ hỗ trợ tỷ lệ 16:9, do đó MacBook (16:10
             <refresh_rate>60</refresh_rate>
         </resolution>
         <resolution>
+            <width>2304</width>
+            <height>1440</height>
+            <refresh_rate>60</refresh_rate>
+        </resolution>
+        <resolution>
+            <width>2880</width>
+            <height>1800</height>
+            <refresh_rate>60</refresh_rate>
+        </resolution>
+        <resolution>
             <width>1920</width>
             <height>1200</height>
             <refresh_rate>60</refresh_rate>
